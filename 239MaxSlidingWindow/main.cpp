@@ -29,7 +29,7 @@ public:
             return a.num < b.num;
         };
         priority_queue<Node, vector<Node>, decltype(cmp)>
-            pq;
+            pq(cmp);
         for (int i = 0; i < k - 1; ++i)
         {
             Node node(i, nums[i]);
